@@ -1,0 +1,18 @@
+[
+  {
+    "Name": "Bard essential",
+    "Author": "Nickoos",
+    "Description": "A compilation of plugins essential for barding and saving resources.",
+    "Version": "1.0",
+    "DownloadUrl": "https://raw.githubusercontent.com/TheNickoos/MultiXIVPresets/refs/heads/main/Presets/BardEssential_1.0.zip",
+    "Plugins": [
+      "AntiAfkKick",
+      "BardToolbox",
+      "Lifestream",
+      "MidiBard2",
+      "Teleporter",
+      "Visibility",
+      "Weatherman"
+    ]
+  }
+]
